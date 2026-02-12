@@ -1,0 +1,351 @@
+body {
+    background-image: url(zpaperbg1.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+/* this is div groups */
+
+.outer {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.main {
+    border: 2px solid;
+    width: 75%;
+    height: auto;
+    backdrop-filter: blur(5px);
+    border-radius: 30px;
+    border-color: rgb(181, 26, 58);
+}
+
+.header {
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.contents {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    justify-content: space-around;
+    align-items: center;
+    height: 500px;
+    border-top: 2px solid rgb(181, 26, 58);
+    border-radius: 30px;
+}
+
+.pictpart {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    justify-content: space-around;
+    height: auto;
+    margin-top: 300px;
+}
+
+.picttext {
+    height: 60px;
+}
+
+.picturestext {
+    color: rgb(181, 26, 58);
+    font-family: "Sigmar One", sans-serif;
+}
+
+.leftcat {
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    animation: upAndDown 2s ease-in-out infinite;
+    border-radius: 10px;
+    height: auto;
+    width: auto;
+    box-shadow: 0px 7px 0px 7px rgb(135,135,135);
+}
+
+
+.pickpartimg {
+    height: 150px;
+    width: 150px;
+    border-radius: 30px;
+}
+
+.pickpartbuttons {
+    border-radius: 10px;
+    height: 175px;
+    width: 175px;
+}
+
+
+.rightcat {
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    animation: upAndDown2 2s ease-in-out infinite;
+    border-radius: 10px;
+    box-shadow: 0px 7px 0px 7px rgb(135,135,135);
+}
+
+.musicpart {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 1200px;
+}
+
+.flowerpart {
+    height: 800px;
+}
+
+/* this is div groups */
+
+.picture {
+    margin-bottom: 50px;
+}
+
+.music {
+    margin-bottom: 50px;
+}
+
+.imgicon {
+    width: 150px;
+    height: 150px;
+    border-radius: 20px;
+}
+
+.picbuttons {
+    cursor: pointer;
+    border-radius: 30px;
+    transition: .7s;
+    border-color: rgb(181, 26, 58);
+}
+
+.picbuttons:hover {
+    scale: 1.2;
+    border-color: brown;
+}
+
+h5 {
+    color: rgb(181, 26, 58);
+    margin-left: 25px;
+    /*
+    animation-name: float;
+    animation-duration: 2s;
+    animation-timing-function: ease-in-out;
+    animation-delay: 0s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    */
+    font-family: "Sigmar One", sans-serif;
+}
+
+.flowerpart {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+
+.flowertop {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    width: auto;
+    gap: 10px;
+}
+
+.leftnote {
+    height: auto;
+    width: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 150px;
+}
+
+.flowerimg {
+
+    border-radius: 50px;
+}
+
+.rightnote {
+    height: auto;
+    width: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 125px;
+}
+
+.flowertext {
+    font-family: Sigmar One, sans-serif;
+    width: 500px;
+    color: rgb(181, 26, 58);
+    font-size: 12px;
+}
+
+.stickynotes {
+    width: 150px;
+    height: auto; 
+    padding: 10px;
+    background-color: #fff9c4; 
+    border-left: 5px solid rgb(181, 26, 58); 
+    box-shadow: 3px 3px 10px rgba(0,0,0,0.1);
+    display: inline-block;
+    transition: 0.5s;
+    font-family: 'Kavoon', serif; 
+}
+
+.leftnote .stickynotes:nth-child(1) { transform: rotate(-5deg); animation: floatUpAndDown 3s ease-in-out infinite; }
+.leftnote .stickynotes:nth-child(2) { transform: rotate(3deg);  animation: floatUpAndDown 3.5s ease-in-out infinite; }
+.leftnote .stickynotes:nth-child(3) { transform: rotate(-2deg); animation: floatUpAndDown 4s ease-in-out infinite; }
+
+.rightnote .stickynotes:nth-child(1) { transform: rotate(4deg);  animation: floatUpAndDown 3.2s ease-in-out infinite; }
+.rightnote .stickynotes:nth-child(2) { transform: rotate(-6deg); animation: floatUpAndDown 3.8s ease-in-out infinite; }
+
+.stickynotes:hover {
+    scale: 1.1;
+    transform: rotate(0deg);
+    z-index: 10;
+}
+
+.stickynotes:hover {
+    scale: 1.1;
+}
+
+.notes {
+    font-size: 10px;
+    margin-left: 10px;
+    font-family: Sigmar One, sans-serif;
+}
+
+.letterpart {
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.headerletter {
+    
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
+}
+
+.lettertextcat {
+    
+    width: 500px;
+    height: auto;
+}
+
+.thoughtspart {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.thoughtsnotes {
+    width: 150px;
+    height: auto; 
+    padding: 10px;
+    background-color: #fff9c4; 
+    border-left: 5px solid rgb(181, 26, 58); 
+    box-shadow: 3px 3px 10px rgba(0,0,0,0.1);
+    display: inline-block;
+    transition: 0.5s;
+    font-family: 'Kavoon', serif; 
+    
+}
+
+/* this is for keyframes */
+@keyframes float {
+    0% {
+        transform: translate(0,0);
+        scale: 1;
+    }
+
+    25% {
+        transform: translate(10,10);
+        scale: 1.1;
+    }
+
+    50% {
+        transform: translate(-10,-10);
+        scale: 0.9;
+    }
+
+    75% {
+        transform: translate(10,10);
+        scale: 1.1;
+    }
+
+    100% {
+        transform: translate(0,0);
+        scale: 1;
+    }
+}
+
+@keyframes upAndDown {
+    0% {
+        transform: rotate(-7deg) translateY(0);
+        scale: 1;
+    }
+    50% {
+        transform: rotate(-7deg) translateY(-20px);
+        scale: 1.05;
+    }
+    100% {
+        transform: rotate(-7deg) translateY(0);
+        scale: 1;
+    }
+}
+
+@keyframes upAndDown2 {
+    0% {
+        transform: rotate(7deg) translateY(0);
+        scale: 1;
+    }
+    50% {
+        transform: rotate(7deg) translateY(-20px);
+        scale: 1.05;
+    }
+    100% {
+        transform: rotate(7deg) translateY(0);
+        scale: 1;
+    }
+}
+
+@keyframes floatUpAndDown {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px); /* Adjust this for a higher/lower bounce */
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+/* key frames */
